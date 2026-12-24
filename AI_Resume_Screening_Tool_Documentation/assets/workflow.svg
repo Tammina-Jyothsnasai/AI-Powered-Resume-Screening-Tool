@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300">
+<rect width="1100" height="300" rx="20" fill="#0b1220"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g fill="#16243a" stroke="#5aa6ff" stroke-width="2">
+<rect x="25" y="90" width="150" height="105" rx="12"/><rect x="215" y="90" width="150" height="105" rx="12"/>
+<rect x="405" y="90" width="150" height="105" rx="12"/><rect x="595" y="90" width="150" height="105" rx="12"/>
+<rect x="785" y="90" width="130" height="105" rx="12"/><rect x="955" y="90" width="120" height="105" rx="12"/>
+</g>
+<g fill="#f3f7ff" font-size="17" font-weight="bold">
+<text x="100" y="130">PDF Resume</text><text x="100" y="157">Upload</text>
+<text x="290" y="130">PyPDF2</text><text x="290" y="157">Text Extraction</text>
+<text x="480" y="130">Job JSON</text><text x="480" y="157">Keywords</text>
+<text x="670" y="130">Substring</text><text x="670" y="157">Comparison</text>
+<text x="850" y="130">Matched</text><text x="850" y="157">Jobs</text>
+<text x="1015" y="130">Streamlit</text><text x="1015" y="157">Results</text>
+</g>
+<g stroke="#a8c7ed" stroke-width="3" fill="none"><path d="M175 142 H207 M365 142 H397 M555 142 H587 M745 142 H777 M915 142 H947"/></g>
+<g fill="#9fb4ce" font-size="14"><text x="550" y="245">Current repository flow — keyword matching, not semantic ML scoring</text></g>
+</g></svg>

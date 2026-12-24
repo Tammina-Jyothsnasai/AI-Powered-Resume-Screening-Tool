@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340">
+<rect width="900" height="340" rx="18" fill="#0b1220"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g fill="#17263d" stroke="#67b2ff" stroke-width="2">
+<rect x="45" y="45" width="220" height="85" rx="12"/><rect x="340" y="45" width="220" height="85" rx="12"/>
+<rect x="635" y="45" width="220" height="85" rx="12"/><rect x="340" y="205" width="220" height="85" rx="12"/>
+</g>
+<g fill="#f3f7ff" font-size="18" font-weight="bold">
+<text x="155" y="80">Resume text</text><text x="155" y="106">lowercase</text>
+<text x="450" y="80">Job description</text><text x="450" y="106">split by commas</text>
+<text x="745" y="80">Check each term</text><text x="745" y="106">substring exists?</text>
+<text x="450" y="240">If any term matches</text><text x="450" y="266">include job title</text>
+</g>
+<g stroke="#a8c7ed" stroke-width="3" fill="none"><path d="M265 87 H332 M560 87 H627 M745 130 V175 H450 V197"/></g>
+<text x="450" y="320" fill="#9fb4ce" font-size="14">No similarity percentage or learned model is calculated by the current code.</text>
+</g></svg>
